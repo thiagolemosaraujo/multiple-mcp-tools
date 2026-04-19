@@ -1,0 +1,10 @@
+Top 5 Most Sold Products Report
+=================================
+
+Product Ranking Analysis:
+
+1. Beans - 4 sales
+2. Shampoo - 1 sale  
+3. Soap - 1 sale
+4. Toothpaste - 1 sale
+5. Rice - 1 sale
